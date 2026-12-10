@@ -1,0 +1,28 @@
+{
+  "channel": "stable",
+  "version": "cruze-base-126-gbca46cc",
+  "build": 126,
+  "published": "2026-12-10",
+  "notes": "",
+  "min_build": 0,
+  "images": {
+    "esp32": {
+      "url": "esp32-126.bin",
+      "size": 1369824,
+      "md5": "14855dea6fcdff9f79d1081858656295",
+      "sha256": "5b664d140ec03921cec09251f72fcaf8796c18bb7483ce4bf4ff4105a786ff0b"
+    },
+    "esp32p4": {
+      "url": "esp32p4-126.bin",
+      "size": 1406544,
+      "md5": "cc9f26948a972fc494436561b9499f66",
+      "sha256": "cc8c3decacf66eb415a93455330c3b5648ad152b4cbd6cb5302278f9c132c7ba"
+    },
+    "esp32s3": {
+      "url": "esp32s3-126.bin",
+      "size": 1342544,
+      "md5": "abb2af3dd7e25dfa304b110ac0184849",
+      "sha256": "a28b8d68c2066861bf145defb6624b3147d420e9eaa4657d14970b3f73965cdb"
+    }
+  }
+}
